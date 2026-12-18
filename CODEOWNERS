@@ -1,0 +1,7 @@
+# Core funcionality - changes here should be rare!
+/src/app.py                   @yelnats
+/src/backend/database.py      @yelnats
+/src/backend/routers/auth.py  @yelnats
+
+# The frontend will need refatored soon to e more object oriented.
+/src/static/  @yelnats
